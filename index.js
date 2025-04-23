@@ -96,7 +96,13 @@ const createPluginExec = () => [
 ]
 
 export default {
-  branches: ['main', 'next'],
+  branches: ['main',
+    {
+      name: process.env.NEXT_BRANCH ?? 'next',
+      channel: 'next',
+      prerelease: true,
+    },
+  ],
   tagFormat: '${version}',
   plugins: [
     // order matters!
