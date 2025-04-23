@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [3.3.0](https://bitbucket.org/hdnet/semantic-release-config/compare/3.3.0%0D3.2.0) (2025-04-23)
+
+
+### Features
+
+* Allow customizing next branch name ([3f8673b](https://bitbucket.org/hdnet/semantic-release-config/commits/3f8673bfb766ee7eadbc1357c6c07a008fd582f6))
+
 ## [3.2.0](https://bitbucket.org/hdnet/semantic-release-config/compare/3.2.0%0D3.1.1) (2024-10-25)
 
 
