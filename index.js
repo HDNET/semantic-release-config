@@ -91,6 +91,7 @@ const createPluginGit = () => [
 const createPluginExec = () => [
   '@semantic-release/exec',
   {
+    prepareCmd: `echo "$(yarn dlx -q node-jq 'del(.stableVersion)' package.json)" >package.json`,
     successCmd: 'echo "${nextRelease.version}" > release.properties',
   },
 ]
