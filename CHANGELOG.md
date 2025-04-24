@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [3.3.1](https://bitbucket.org/hdnet/semantic-release-config/compare/3.3.1%0D3.3.0) (2025-04-24)
+
+
+### Bug Fixes
+
+* Fix next channel commits by removing stable version from package json ([913c49b](https://bitbucket.org/hdnet/semantic-release-config/commits/913c49bceb722c85391b7005c330fa75f118e597))
+
 ## [3.3.0](https://bitbucket.org/hdnet/semantic-release-config/compare/3.3.0%0D3.2.0) (2025-04-23)
 
 
