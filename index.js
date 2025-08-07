@@ -120,7 +120,7 @@ export default {
     createPluginChangelog(),
     ...(existsSync('package-lock.json') ? [createPluginNpm()] : []),
     // yarn plugin needs at least yarn v2, so we check for .yarnrc.yml as indicator for yarn 2+
-    ...(existsSync('.yarnrc.yml') ? [createPluginYarn()] : []),
+    ...(existsSync('.yarnrc.yml') ? createPluginYarn() : []),
     createPluginGit(),
     createPluginExec(),
   ],
