@@ -1,6 +1,13 @@
 # Changelog
 
 
+## [3.3.2](https://bitbucket.org/hdnet/semantic-release-config/compare/3.3.2%0D3.3.1) (2025-08-07)
+
+
+### Bug Fixes
+
+* **yarn-prerelease:** Fix prerelease ([3c9b282](https://bitbucket.org/hdnet/semantic-release-config/commits/3c9b28222a0c116b7b2c4fcb584d65b869bd5a60))
+
 ## [3.3.1](https://bitbucket.org/hdnet/semantic-release-config/compare/3.3.1%0D3.3.0) (2025-04-24)
 
 
