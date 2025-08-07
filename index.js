@@ -70,10 +70,19 @@ const createPluginNpm = () => [
 ]
 
 const createPluginYarn = () => [
-  'semantic-release-yarn',
-  {
-    npmPublish: process.env.PUBLISH === 'true',
-  },
+  [
+    'semantic-release-yarn',
+    {
+      npmPublish: process.env.PUBLISH === 'true',
+    },
+  ],
+  // @see https://github.com/yarnpkg/berry/issues/4328
+  [
+    '@semantic-release/exec',
+    {
+      prepareCmd: `echo "$(yarn dlx -q node-jq 'del(.stableVersion)' package.json)" >package.json`,
+    },
+  ]
 ]
 
 const createPluginGit = () => [
@@ -91,7 +100,6 @@ const createPluginGit = () => [
 const createPluginExec = () => [
   '@semantic-release/exec',
   {
-    prepareCmd: `echo "$(yarn dlx -q node-jq 'del(.stableVersion)' package.json)" >package.json`,
     successCmd: 'echo "${nextRelease.version}" > release.properties',
   },
 ]
