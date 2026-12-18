@@ -1,6 +1,11 @@
 # Changelog
 
 
+## <small>3.3.4 (2026-12-18)</small>
+
+* Merge pull request #1 from HDNET/feature/github-npm-trusted-publishing ([eb6a41f](https://github.com/HDNET/semantic-release-config/commit/eb6a41f)), closes [#1](https://github.com/HDNET/semantic-release-config/issues/1)
+* ci: publish to npm via GitHub Actions trusted publishing ([1d2cc7b](https://github.com/HDNET/semantic-release-config/commit/1d2cc7b))
+
 ## [3.3.3](https://bitbucket.org/hdnet/semantic-release-config/compare/3.3.3%0D3.3.2) (2025-08-07)
 
 
